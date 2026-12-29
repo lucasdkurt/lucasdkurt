@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 284" role="img" aria-labelledby="t">
+<title id="t">Planilha com o nome Lucas Pereira. Hoje: analista sênior de operações. Próximo passo: desenvolvimento em Java.</title>
+<style>
+text{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif;fill:#e8eeea}
+.m{font-family:Consolas,"SF Mono",Menlo,monospace}
+.s{fill:#94a39b}.g{fill:#3fbf7a}
+.c{animation:p 1.1s steps(1) infinite}@keyframes p{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.c{animation:none}}
+</style>
+<clipPath id="r"><rect width="840" height="284" rx="10"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="840" height="284" fill="#0f1512"/>
+<rect width="840" height="64" fill="#18201c"/><rect y="64" width="44" height="188" fill="#18201c"/><rect y="252" width="840" height="32" fill="#18201c"/>
+<rect x="84" y="38" width="540" height="26" fill="#1c3a2a"/><rect y="90" width="44" height="70" fill="#1c3a2a"/>
+<path d="M0 38H840M0 64H840M0 90H840M0 160H840M0 206H840M0 252H840M44 38V252M84 38V252M264 38V90M264 160V252M624 38V252M84 0V38" stroke="#2d3832" fill="none"/>
+<text x="42" y="25" font-size="15" text-anchor="middle">B2</text>
+<text x="100" y="25" font-size="16" font-style="italic" class="s">fx</text>
+<text x="130" y="25" font-size="16" class="m">=SE(repetitivo; automatizar; melhorar)</text>
+<g font-size="13" text-anchor="middle" class="s"><text x="64" y="56" class="s">A</text><text x="174" y="56" class="g" font-weight="600">B</text><text x="444" y="56" class="g" font-weight="600">C</text><text x="732" y="56" class="s">D</text>
+<text x="22" y="82" class="s">1</text><text x="22" y="130" class="g" font-weight="600">2</text><text x="22" y="188" class="s">3</text><text x="22" y="234" class="s">4</text></g>
+<text x="100" y="139" font-size="40" font-weight="700">Lucas Pereira</text>
+<rect x="362" y="106" width="2.5" height="40" fill="#3fbf7a" class="c"/>
+<rect x="84" y="90" width="540" height="70" fill="none" stroke="#3fbf7a" stroke-width="3"/><rect x="619" y="155" width="10" height="10" fill="#3fbf7a" stroke="#0f1512" stroke-width="2"/>
+<g font-size="20"><text x="100" y="190" class="s">Hoje</text><text x="280" y="190">Analista sênior de operações</text>
+<text x="100" y="236" class="s">Próximo passo</text><text x="280" y="236">Desenvolvimento em Java</text></g>
+<rect x="44" y="252" width="90" height="32" fill="#0f1512"/><rect x="44" y="281" width="90" height="3" fill="#3fbf7a"/>
+<text x="89" y="273" font-size="14" font-weight="600" text-anchor="middle" class="g">Perfil</text><text x="180" y="273" font-size="14" text-anchor="middle" class="s">Projetos</text>
+</g><rect x=".5" y=".5" width="839" height="283" rx="10" fill="none" stroke="#2d3832"/></svg>
