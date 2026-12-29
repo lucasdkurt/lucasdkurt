@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 372"><style>.k{fill:#d98cc0}.s{fill:#8fc98f}.y{fill:#6cb2eb}.f{fill:#e6c07b}</style><rect x=".5" y=".5" width="839" height="371" rx="12" fill="#1b1f27" stroke="#343b47"/><path d="M0 44H840" stroke="#343b47"/><rect x="24" y="0" width="130" height="44" fill="#262c37"/><rect x="24" y="41" width="130" height="3" fill="#e8833a"/><g font-family="Consolas,SF Mono,Menlo,monospace" font-size="19" fill="#d5dbe5"><text x="89" y="28" font-size="16" text-anchor="middle">Lucas.java</text>
+<text x="44" y="78" text-anchor="end" fill="#667080">1</text><text x="66" y="78" xml:space="preserve"><tspan class="k">public class</tspan> <tspan class="y">Lucas</tspan> {</text>
+<text x="44" y="106" text-anchor="end" fill="#667080">2</text><text x="66" y="106" xml:space="preserve">    <tspan class="y">String</tspan> hoje = <tspan class="s">"Analista sênior de operações"</tspan>;</text>
+<text x="44" y="134" text-anchor="end" fill="#667080">3</text><text x="66" y="134" xml:space="preserve">    <tspan class="y">String</tspan> rumo = <tspan class="s">"Desenvolvimento em Java"</tspan>;</text>
+<text x="44" y="162" text-anchor="end" fill="#667080">4</text><text x="66" y="162" xml:space="preserve">    <tspan class="y">List</tspan>&lt;<tspan class="y">String</tspan>&gt; uso = <tspan class="y">List</tspan>.<tspan class="f">of</tspan>(<tspan class="s">"Excel"</tspan>, <tspan class="s">"IA"</tspan>, <tspan class="s">"Java"</tspan>);</text>
+<text x="44" y="190" text-anchor="end" fill="#667080">5</text><text x="66" y="190" xml:space="preserve"></text>
+<text x="44" y="218" text-anchor="end" fill="#667080">6</text><text x="66" y="218" xml:space="preserve">    <tspan class="k">void</tspan> <tspan class="f">trabalhar</tspan>(<tspan class="y">Tarefa</tspan> tarefa) {</text>
+<text x="44" y="246" text-anchor="end" fill="#667080">7</text><text x="66" y="246" xml:space="preserve">        <tspan class="k">if</tspan> (tarefa.<tspan class="f">repetitiva</tspan>()) <tspan class="f">automatizar</tspan>(tarefa);</text>
+<text x="44" y="274" text-anchor="end" fill="#667080">8</text><text x="66" y="274" xml:space="preserve">        <tspan class="k">else</tspan> <tspan class="f">melhorar</tspan>(tarefa);</text>
+<text x="44" y="302" text-anchor="end" fill="#667080">9</text><text x="66" y="302" xml:space="preserve">    }</text>
+<text x="44" y="330" text-anchor="end" fill="#667080">10</text><text x="66" y="330" xml:space="preserve">}</text>
+</g></svg>
