@@ -1,8 +1,1 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.svg">
-  <img src="assets/banner-claro.svg" width="100%" alt="Planilha com o nome Lucas Pereira. Hoje: analista sênior de operações. Próximo passo: desenvolvimento em Java.">
-</picture>
-
-Trabalho do lado de quem usa a planilha, o processo e o sistema. Agora estou aprendendo a construir as ferramentas.
-
-Os primeiros projetos aparecem aqui em breve.
+<img src="assets/codigo.svg" width="100%" alt="Classe Java que descreve Lucas. Hoje: analista sênior de operações. Rumo: desenvolvimento em Java. Usa Excel, IA e Java. Se a tarefa é repetitiva, automatiza; senão, melhora.">
